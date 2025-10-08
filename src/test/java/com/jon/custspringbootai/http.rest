@@ -1,0 +1,13 @@
+GET http://localhost:8080/chat?query=你好，很高兴认识你，能简单介绍一下自己吗？
+###########
+GET http://localhost:8080/mem/chat?query=告诉我你是qwen3的哪个版本哦，比如：14b、8b还是32b
+###########
+GET http://localhost:8080/mem/messages
+###########
+GET http://localhost:8080/memin/call?query=告诉我你是qwen3的哪个版本哦，比如：14b、8b还是32b&&conversation_id=ljjava
+###########
+GET http://localhost:8080/memin/messages?conversation_id=ljjava
+###########
+GET http://localhost:8080/chat_1?query=你好，很高兴认识你，能简单介绍一下自己吗？
+###########
+GET http://localhost:8080/stream?query=你好，很高兴认识你，能简单介绍一下自己吗？

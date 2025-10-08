@@ -1,0 +1,22 @@
+spring:
+  ai:
+    dashscope:
+      api-key: sk-24cc6b376bed4063b983c8feb3927d28
+      chat:
+        options:
+          model: qwen3-8b
+          temperature: 0.8
+          top-p: 0.8
+    memory:
+      redis:
+        host: 8.140.193.107
+        port: 6379
+        db: 1
+        password: FuhZ7ZplgnYuLll1OYPUd3lD
+        timeout:  5000
+
+  application:
+    name: custspringbootai
+logging:
+  level:
+    org.springframework.ai.chat.client.advisor: INFO
